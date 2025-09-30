@@ -1,0 +1,1 @@
+we use public brain related long read RNA seq data to assembly a transcript model that incorporate many novel transcript, then module a Augment transcript annotation by adding the novel transcript to Gencode.
