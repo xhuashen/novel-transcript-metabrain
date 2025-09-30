@@ -1,0 +1,1014 @@
+读取输入文件: /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/Before_peer/Augment_TX_bed_updatename.csv 
+读取输入文件:读取输入文件: 读取输入文件: /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/Before_peer/Gencode_GX_bed_updatename.csv /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/Before_peer/Augment_GX_bed_updatename.csv /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/Before_peer/Gencode_TX_bed_updatename.csv 
+ 
+
+文件夹已存在: /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/After_peer/Augment_TX_bed_updatename 
+文件夹已存在: /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/After_peer/Augment_GX_bed_updatename 
+文件夹已存在: /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/After_peer/Gencode_TX_bed_updatename 
+文件夹已存在: /qitinglab/shenlongxin/metabrain/BrainGVEX/phenotype/After_peer/Gencode_GX_bed_updatename 
+NULL
+NULL
+NULL
+NULL
+[1] 60
+NULL
+NULL
+NULL
+NULL
+[1] 60
+NULL
+NULL
+NULL
+NULL
+[1] 60
+NULL
+NULL
+NULL
+NULL
+[1] 60
+	iteration 0/1000
+	iteration 1/1000
+	iteration 2/1000
+	iteration 3/1000
+	iteration 4/1000
+	iteration 5/1000
+	iteration 6/1000
+	iteration 7/1000
+	iteration 8/1000
+	iteration 9/1000
+	iteration 10/1000
+	iteration 11/1000
+	iteration 12/1000
+	iteration 13/1000
+	iteration 14/1000
+	iteration 15/1000
+	iteration 16/1000
+	iteration 17/1000
+	iteration 18/1000
+	iteration 19/1000
+	iteration 20/1000
+	iteration 21/1000
+	iteration 22/1000
+	iteration 23/1000
+	iteration 24/1000
+	iteration 25/1000
+	iteration 26/1000
+	iteration 27/1000
+	iteration 28/1000
+	iteration 29/1000
+	iteration 30/1000
+	iteration 31/1000
+	iteration 32/1000
+	iteration 33/1000
+	iteration 34/1000
+	iteration 35/1000
+	iteration 36/1000
+	iteration 37/1000
+	iteration 38/1000
+	iteration 39/1000
+	iteration 40/1000
+	iteration 41/1000
+	iteration 42/1000
+	iteration 43/1000
+	iteration 44/1000
+	iteration 45/1000
+	iteration 46/1000
+	iteration 47/1000
+	iteration 48/1000
+	iteration 49/1000
+	iteration 50/1000
+	iteration 51/1000
+	iteration 52/1000
+	iteration 53/1000
+	iteration 54/1000
+	iteration 55/1000
+	iteration 56/1000
+	iteration 57/1000
+	iteration 58/1000
+	iteration 59/1000
+	iteration 60/1000
+	iteration 61/1000
+	iteration 62/1000
+	iteration 63/1000
+	iteration 64/1000
+	iteration 65/1000
+	iteration 66/1000
+	iteration 67/1000
+	iteration 68/1000
+	iteration 69/1000
+	iteration 70/1000
+	iteration 71/1000
+	iteration 72/1000
+	iteration 73/1000
+	iteration 74/1000
+	iteration 75/1000
+	iteration 76/1000
+	iteration 77/1000
+	iteration 78/1000
+	iteration 79/1000
+	iteration 80/1000
+	iteration 81/1000
+	iteration 82/1000
+	iteration 83/1000
+	iteration 84/1000
+	iteration 85/1000
+	iteration 86/1000
+	iteration 87/1000
+	iteration 88/1000
+	iteration 89/1000
+	iteration 90/1000
+	iteration 91/1000
+	iteration 92/1000
+	iteration 93/1000
+	iteration 94/1000
+	iteration 95/1000
+	iteration 96/1000
+	iteration 97/1000
+	iteration 98/1000
+	iteration 99/1000
+	iteration 100/1000
+	iteration 101/1000
+	iteration 102/1000
+	iteration 103/1000
+	iteration 104/1000
+	iteration 105/1000
+	iteration 106/1000
+	iteration 107/1000
+	iteration 108/1000
+	iteration 109/1000
+	iteration 110/1000
+	iteration 111/1000
+	iteration 112/1000
+	iteration 113/1000
+	iteration 114/1000
+	iteration 115/1000
+	iteration 116/1000
+	iteration 117/1000
+	iteration 118/1000
+	iteration 119/1000
+	iteration 120/1000
+	iteration 121/1000
+	iteration 122/1000
+	iteration 123/1000
+	iteration 124/1000
+	iteration 125/1000
+	iteration 126/1000
+	iteration 127/1000
+	iteration 128/1000
+	iteration 129/1000
+	iteration 130/1000
+	iteration 131/1000
+	iteration 132/1000
+	iteration 133/1000
+	iteration 134/1000
+	iteration 135/1000
+	iteration 136/1000
+	iteration 137/1000
+	iteration 138/1000
+	iteration 139/1000
+	iteration 140/1000
+	iteration 141/1000
+	iteration 142/1000
+	iteration 143/1000
+	iteration 144/1000
+	iteration 145/1000
+	iteration 146/1000
+	iteration 147/1000
+	iteration 148/1000
+	iteration 149/1000
+	iteration 150/1000
+	iteration 151/1000
+	iteration 152/1000
+	iteration 153/1000
+	iteration 154/1000
+	iteration 155/1000
+	iteration 156/1000
+	iteration 157/1000
+	iteration 158/1000
+	iteration 159/1000
+	iteration 160/1000
+	iteration 161/1000
+	iteration 162/1000
+	iteration 163/1000
+	iteration 164/1000
+	iteration 165/1000
+	iteration 166/1000
+	iteration 167/1000
+	iteration 168/1000
+	iteration 169/1000
+	iteration 170/1000
+	iteration 171/1000
+	iteration 172/1000
+	iteration 173/1000
+	iteration 174/1000
+	iteration 175/1000
+	iteration 176/1000
+	iteration 177/1000
+	iteration 178/1000
+	iteration 179/1000
+	iteration 180/1000
+	iteration 181/1000
+	iteration 182/1000
+	iteration 183/1000
+	iteration 184/1000
+	iteration 185/1000
+	iteration 186/1000
+	iteration 187/1000
+	iteration 188/1000
+	iteration 189/1000
+	iteration 190/1000
+	iteration 191/1000
+	iteration 192/1000
+	iteration 193/1000
+	iteration 194/1000
+	iteration 195/1000
+	iteration 196/1000
+	iteration 197/1000
+	iteration 198/1000
+	iteration 199/1000
+	iteration 200/1000
+	iteration 201/1000
+	iteration 202/1000
+	iteration 203/1000
+	iteration 204/1000
+	iteration 205/1000
+	iteration 206/1000
+	iteration 207/1000
+	iteration 208/1000
+	iteration 209/1000
+	iteration 210/1000
+	iteration 211/1000
+	iteration 212/1000
+	iteration 213/1000
+	iteration 214/1000
+	iteration 215/1000
+	iteration 216/1000
+	iteration 217/1000
+	iteration 218/1000
+	iteration 219/1000
+	iteration 220/1000
+	iteration 221/1000
+	iteration 222/1000
+	iteration 223/1000
+	iteration 224/1000
+	iteration 225/1000
+	iteration 226/1000
+	iteration 227/1000
+	iteration 228/1000
+	iteration 229/1000
+	iteration 230/1000
+	iteration 231/1000
+Converged (var(residuals)) after 231 iterations
+
+NULL
+            [,1]
+  [1,] 0.9103378
+  [2,] 0.6233242
+  [3,] 0.5448012
+  [4,] 0.5059431
+  [5,] 0.4783199
+  [6,] 0.4589541
+  [7,] 0.4463566
+  [8,] 0.4365063
+  [9,] 0.4290692
+ [10,] 0.4236490
+ [11,] 0.4195775
+ [12,] 0.4163463
+ [13,] 0.4137135
+ [14,] 0.4115428
+ [15,] 0.4096066
+ [16,] 0.4078765
+ [17,] 0.4063520
+ [18,] 0.4050040
+ [19,] 0.4038333
+ [20,] 0.4028457
+ [21,] 0.4020456
+ [22,] 0.4014392
+ [23,] 0.4009835
+ [24,] 0.4006417
+ [25,] 0.4003739
+ [26,] 0.4001887
+ [27,] 0.4000700
+ [28,] 0.4000252
+ [29,] 0.4000263
+ [30,] 0.4000476
+ [31,] 0.4000808
+ [32,] 0.4001249
+ [33,] 0.4001823
+ [34,] 0.4002354
+ [35,] 0.4002955
+ [36,] 0.4003519
+ [37,] 0.4004077
+ [38,] 0.4004608
+ [39,] 0.4005121
+ [40,] 0.4005632
+ [41,] 0.4006121
+ [42,] 0.4006570
+ [43,] 0.4006986
+ [44,] 0.4007376
+ [45,] 0.4007760
+ [46,] 0.4008097
+ [47,] 0.4008408
+ [48,] 0.4008750
+ [49,] 0.4009057
+ [50,] 0.4009315
+ [51,] 0.4009581
+ [52,] 0.4009872
+ [53,] 0.4010143
+ [54,] 0.4010337
+ [55,] 0.4010555
+ [56,] 0.4010751
+ [57,] 0.4010964
+ [58,] 0.4011164
+ [59,] 0.4011328
+ [60,] 0.4011481
+ [61,] 0.4011663
+ [62,] 0.4011842
+ [63,] 0.4011964
+ [64,] 0.4012123
+ [65,] 0.4012271
+ [66,] 0.4012396
+ [67,] 0.4012538
+ [68,] 0.4012650
+ [69,] 0.4012754
+ [70,] 0.4012873
+ [71,] 0.4012996
+ [72,] 0.4013101
+ [73,] 0.4013208
+ [74,] 0.4013300
+ [75,] 0.4013419
+ [76,] 0.4013504
+ [77,] 0.4013557
+ [78,] 0.4013638
+ [79,] 0.4013736
+ [80,] 0.4013795
+ [81,] 0.4013901
+ [82,] 0.4013959
+ [83,] 0.4014049
+ [84,] 0.4014109
+ [85,] 0.4014172
+ [86,] 0.4014217
+ [87,] 0.4014313
+ [88,] 0.4014378
+ [89,] 0.4014429
+ [90,] 0.4014515
+ [91,] 0.4014565
+ [92,] 0.4014637
+ [93,] 0.4014673
+ [94,] 0.4014738
+ [95,] 0.4014769
+ [96,] 0.4014801
+ [97,] 0.4014854
+ [98,] 0.4014917
+ [99,] 0.4014955
+[100,] 0.4014996
+[101,] 0.4015036
+[102,] 0.4015098
+[103,] 0.4015131
+[104,] 0.4015157
+[105,] 0.4015203
+[106,] 0.4015245
+[107,] 0.4015276
+[108,] 0.4015318
+[109,] 0.4015347
+[110,] 0.4015382
+[111,] 0.4015434
+[112,] 0.4015472
+[113,] 0.4015509
+[114,] 0.4015559
+[115,] 0.4015574
+[116,] 0.4015599
+[117,] 0.4015616
+[118,] 0.4015642
+[119,] 0.4015675
+[120,] 0.4015695
+[121,] 0.4015715
+[122,] 0.4015743
+[123,] 0.4015771
+[124,] 0.4015798
+[125,] 0.4015810
+[126,] 0.4015817
+[127,] 0.4015842
+[128,] 0.4015863
+[129,] 0.4015895
+[130,] 0.4015913
+[131,] 0.4015920
+[132,] 0.4015958
+[133,] 0.4015963
+[134,] 0.4015983
+[135,] 0.4016004
+[136,] 0.4016017
+[137,] 0.4016036
+[138,] 0.4016053
+[139,] 0.4016066
+[140,] 0.4016079
+[141,] 0.4016103
+[142,] 0.4016117
+[143,] 0.4016141
+[144,] 0.4016147
+[145,] 0.4016171
+[146,] 0.4016183
+[147,] 0.4016199
+[148,] 0.4016213
+[149,] 0.4016230
+[150,] 0.4016242
+[151,] 0.4016258
+[152,] 0.4016274
+[153,] 0.4016289
+[154,] 0.4016297
+[155,] 0.4016314
+[156,] 0.4016330
+[157,] 0.4016339
+[158,] 0.4016351
+[159,] 0.4016362
+[160,] 0.4016374
+[161,] 0.4016384
+[162,] 0.4016399
+[163,] 0.4016410
+[164,] 0.4016416
+[165,] 0.4016421
+[166,] 0.4016429
+[167,] 0.4016447
+[168,] 0.4016450
+[169,] 0.4016467
+[170,] 0.4016479
+[171,] 0.4016493
+[172,] 0.4016503
+[173,] 0.4016512
+[174,] 0.4016517
+[175,] 0.4016526
+[176,] 0.4016535
+[177,] 0.4016543
+[178,] 0.4016555
+[179,] 0.4016564
+[180,] 0.4016574
+[181,] 0.4016583
+[182,] 0.4016590
+[183,] 0.4016598
+[184,] 0.4016609
+[185,] 0.4016614
+[186,] 0.4016621
+[187,] 0.4016629
+[188,] 0.4016632
+[189,] 0.4016639
+[190,] 0.4016644
+[191,] 0.4016652
+[192,] 0.4016657
+[193,] 0.4016663
+[194,] 0.4016671
+[195,] 0.4016677
+[196,] 0.4016692
+[197,] 0.4016698
+[198,] 0.4016702
+[199,] 0.4016705
+[200,] 0.4016713
+[201,] 0.4016717
+[202,] 0.4016723
+[203,] 0.4016728
+[204,] 0.4016735
+[205,] 0.4016742
+[206,] 0.4016749
+[207,] 0.4016754
+[208,] 0.4016763
+[209,] 0.4016766
+[210,] 0.4016772
+[211,] 0.4016779
+[212,] 0.4016786
+[213,] 0.4016788
+[214,] 0.4016799
+[215,] 0.4016803
+[216,] 0.4016805
+[217,] 0.4016806
+[218,] 0.4016813
+[219,] 0.4016818
+[220,] 0.4016820
+[221,] 0.4016823
+[222,] 0.4016824
+[223,] 0.4016833
+[224,] 0.4016841
+[225,] 0.4016846
+[226,] 0.4016851
+[227,] 0.4016861
+[228,] 0.4016865
+[229,] 0.4016871
+[230,] 0.4016874
+[231,] 0.4016881
+	iteration 0/1000
+	iteration 1/1000
+	iteration 2/1000
+	iteration 3/1000
+	iteration 4/1000
+	iteration 5/1000
+	iteration 6/1000
+	iteration 7/1000
+	iteration 8/1000
+	iteration 9/1000
+	iteration 10/1000
+	iteration 11/1000
+	iteration 12/1000
+	iteration 13/1000
+	iteration 14/1000
+	iteration 15/1000
+	iteration 16/1000
+	iteration 17/1000
+	iteration 18/1000
+	iteration 19/1000
+	iteration 20/1000
+	iteration 21/1000
+	iteration 22/1000
+	iteration 23/1000
+	iteration 24/1000
+	iteration 25/1000
+	iteration 26/1000
+	iteration 27/1000
+	iteration 28/1000
+	iteration 29/1000
+	iteration 30/1000
+	iteration 31/1000
+	iteration 32/1000
+	iteration 33/1000
+	iteration 34/1000
+	iteration 35/1000
+	iteration 36/1000
+	iteration 37/1000
+	iteration 38/1000
+	iteration 39/1000
+	iteration 40/1000
+	iteration 41/1000
+	iteration 42/1000
+	iteration 43/1000
+	iteration 44/1000
+	iteration 45/1000
+	iteration 46/1000
+	iteration 47/1000
+	iteration 48/1000
+	iteration 49/1000
+	iteration 50/1000
+	iteration 51/1000
+	iteration 52/1000
+	iteration 53/1000
+	iteration 54/1000
+	iteration 55/1000
+	iteration 56/1000
+	iteration 57/1000
+	iteration 58/1000
+	iteration 59/1000
+	iteration 60/1000
+	iteration 61/1000
+	iteration 62/1000
+	iteration 63/1000
+	iteration 64/1000
+	iteration 65/1000
+	iteration 66/1000
+	iteration 67/1000
+	iteration 68/1000
+	iteration 69/1000
+	iteration 70/1000
+	iteration 71/1000
+	iteration 72/1000
+	iteration 73/1000
+	iteration 74/1000
+	iteration 75/1000
+	iteration 76/1000
+	iteration 77/1000
+	iteration 78/1000
+	iteration 79/1000
+	iteration 80/1000
+	iteration 81/1000
+	iteration 82/1000
+	iteration 83/1000
+	iteration 84/1000
+	iteration 85/1000
+	iteration 86/1000
+	iteration 87/1000
+	iteration 88/1000
+	iteration 89/1000
+	iteration 90/1000
+	iteration 91/1000
+	iteration 92/1000
+	iteration 93/1000
+	iteration 94/1000
+	iteration 95/1000
+	iteration 96/1000
+	iteration 97/1000
+	iteration 98/1000
+	iteration 99/1000
+	iteration 100/1000
+	iteration 101/1000
+	iteration 102/1000
+	iteration 103/1000
+	iteration 104/1000
+	iteration 105/1000
+	iteration 106/1000
+	iteration 107/1000
+	iteration 108/1000
+	iteration 109/1000
+	iteration 110/1000
+	iteration 111/1000
+	iteration 112/1000
+	iteration 113/1000
+	iteration 114/1000
+	iteration 115/1000
+	iteration 116/1000
+	iteration 117/1000
+	iteration 118/1000
+	iteration 119/1000
+	iteration 120/1000
+	iteration 121/1000
+	iteration 122/1000
+	iteration 123/1000
+	iteration 124/1000
+	iteration 125/1000
+	iteration 126/1000
+	iteration 127/1000
+	iteration 128/1000
+	iteration 129/1000
+	iteration 130/1000
+	iteration 131/1000
+	iteration 132/1000
+	iteration 133/1000
+	iteration 134/1000
+	iteration 135/1000
+	iteration 136/1000
+	iteration 137/1000
+	iteration 138/1000
+	iteration 139/1000
+	iteration 140/1000
+	iteration 141/1000
+	iteration 142/1000
+	iteration 143/1000
+	iteration 144/1000
+	iteration 145/1000
+	iteration 146/1000
+	iteration 147/1000
+	iteration 148/1000
+	iteration 149/1000
+	iteration 150/1000
+	iteration 151/1000
+	iteration 152/1000
+	iteration 153/1000
+	iteration 154/1000
+	iteration 155/1000
+	iteration 156/1000
+	iteration 157/1000
+	iteration 158/1000
+	iteration 159/1000
+	iteration 160/1000
+	iteration 161/1000
+	iteration 162/1000
+	iteration 163/1000
+	iteration 164/1000
+	iteration 165/1000
+	iteration 166/1000
+	iteration 167/1000
+	iteration 168/1000
+	iteration 169/1000
+	iteration 170/1000
+	iteration 171/1000
+	iteration 172/1000
+	iteration 173/1000
+	iteration 174/1000
+	iteration 175/1000
+	iteration 176/1000
+	iteration 177/1000
+	iteration 178/1000
+	iteration 179/1000
+	iteration 180/1000
+	iteration 181/1000
+	iteration 182/1000
+	iteration 183/1000
+	iteration 184/1000
+	iteration 185/1000
+	iteration 186/1000
+	iteration 187/1000
+	iteration 188/1000
+	iteration 189/1000
+	iteration 190/1000
+	iteration 191/1000
+	iteration 192/1000
+	iteration 193/1000
+	iteration 194/1000
+	iteration 195/1000
+	iteration 196/1000
+	iteration 197/1000
+	iteration 198/1000
+	iteration 199/1000
+	iteration 200/1000
+	iteration 201/1000
+	iteration 202/1000
+	iteration 203/1000
+	iteration 204/1000
+	iteration 205/1000
+	iteration 206/1000
+	iteration 207/1000
+	iteration 208/1000
+	iteration 209/1000
+	iteration 210/1000
+	iteration 211/1000
+	iteration 212/1000
+	iteration 213/1000
+	iteration 214/1000
+	iteration 215/1000
+	iteration 216/1000
+	iteration 217/1000
+	iteration 218/1000
+	iteration 219/1000
+	iteration 220/1000
+	iteration 221/1000
+	iteration 222/1000
+	iteration 223/1000
+	iteration 224/1000
+	iteration 225/1000
+	iteration 226/1000
+	iteration 227/1000
+	iteration 228/1000
+	iteration 229/1000
+	iteration 230/1000
+	iteration 231/1000
+	iteration 232/1000
+	iteration 233/1000
+	iteration 234/1000
+	iteration 235/1000
+	iteration 236/1000
+	iteration 237/1000
+	iteration 238/1000
+	iteration 239/1000
+	iteration 240/1000
+	iteration 241/1000
+	iteration 242/1000
+	iteration 243/1000
+	iteration 244/1000
+	iteration 245/1000
+	iteration 246/1000
+	iteration 247/1000
+	iteration 248/1000
+	iteration 249/1000
+	iteration 250/1000
+	iteration 251/1000
+	iteration 252/1000
+	iteration 253/1000
+	iteration 254/1000
+	iteration 255/1000
+	iteration 256/1000
+	iteration 257/1000
+Converged (var(residuals)) after 257 iterations
+
+NULL
+            [,1]
+  [1,] 0.9124177
+  [2,] 0.6351849
+  [3,] 0.5605346
+  [4,] 0.5266098
+  [5,] 0.5030969
+  [6,] 0.4852507
+  [7,] 0.4725374
+  [8,] 0.4626086
+  [9,] 0.4553419
+ [10,] 0.4498134
+ [11,] 0.4455688
+ [12,] 0.4422081
+ [13,] 0.4394175
+ [14,] 0.4369717
+ [15,] 0.4348978
+ [16,] 0.4331386
+ [17,] 0.4316228
+ [18,] 0.4302886
+ [19,] 0.4291572
+ [20,] 0.4281887
+ [21,] 0.4273546
+ [22,] 0.4266872
+ [23,] 0.4261493
+ [24,] 0.4257762
+ [25,] 0.4255248
+ [26,] 0.4253957
+ [27,] 0.4253352
+ [28,] 0.4253359
+ [29,] 0.4253694
+ [30,] 0.4254185
+ [31,] 0.4254756
+ [32,] 0.4255398
+ [33,] 0.4256017
+ [34,] 0.4256668
+ [35,] 0.4257322
+ [36,] 0.4257906
+ [37,] 0.4258429
+ [38,] 0.4258972
+ [39,] 0.4259525
+ [40,] 0.4260061
+ [41,] 0.4260567
+ [42,] 0.4260963
+ [43,] 0.4261389
+ [44,] 0.4261776
+ [45,] 0.4262175
+ [46,] 0.4262549
+ [47,] 0.4262850
+ [48,] 0.4263186
+ [49,] 0.4263448
+ [50,] 0.4263756
+ [51,] 0.4264023
+ [52,] 0.4264263
+ [53,] 0.4264473
+ [54,] 0.4264697
+ [55,] 0.4264912
+ [56,] 0.4265122
+ [57,] 0.4265256
+ [58,] 0.4265428
+ [59,] 0.4265585
+ [60,] 0.4265714
+ [61,] 0.4265839
+ [62,] 0.4265956
+ [63,] 0.4266128
+ [64,] 0.4266274
+ [65,] 0.4266385
+ [66,] 0.4266535
+ [67,] 0.4266657
+ [68,] 0.4266734
+ [69,] 0.4266859
+ [70,] 0.4266933
+ [71,] 0.4267004
+ [72,] 0.4267034
+ [73,] 0.4267130
+ [74,] 0.4267175
+ [75,] 0.4267236
+ [76,] 0.4267283
+ [77,] 0.4267357
+ [78,] 0.4267436
+ [79,] 0.4267493
+ [80,] 0.4267526
+ [81,] 0.4267580
+ [82,] 0.4267615
+ [83,] 0.4267620
+ [84,] 0.4267644
+ [85,] 0.4267653
+ [86,] 0.4267689
+ [87,] 0.4267744
+ [88,] 0.4267803
+ [89,] 0.4267852
+ [90,] 0.4267896
+ [91,] 0.4267940
+ [92,] 0.4267967
+ [93,] 0.4267993
+ [94,] 0.4268028
+ [95,] 0.4268056
+ [96,] 0.4268093
+ [97,] 0.4268125
+ [98,] 0.4268190
+ [99,] 0.4268233
+[100,] 0.4268249
+[101,] 0.4268273
+[102,] 0.4268290
+[103,] 0.4268321
+[104,] 0.4268332
+[105,] 0.4268354
+[106,] 0.4268358
+[107,] 0.4268388
+[108,] 0.4268421
+[109,] 0.4268445
+[110,] 0.4268455
+[111,] 0.4268499
+[112,] 0.4268526
+[113,] 0.4268548
+[114,] 0.4268582
+[115,] 0.4268605
+[116,] 0.4268607
+[117,] 0.4268622
+[118,] 0.4268659
+[119,] 0.4268642
+[120,] 0.4268682
+[121,] 0.4268690
+[122,] 0.4268740
+[123,] 0.4268733
+[124,] 0.4268727
+[125,] 0.4268755
+[126,] 0.4268799
+[127,] 0.4268808
+[128,] 0.4268844
+[129,] 0.4268850
+[130,] 0.4268869
+[131,] 0.4268899
+[132,] 0.4268914
+[133,] 0.4268945
+[134,] 0.4268972
+[135,] 0.4268983
+[136,] 0.4268998
+[137,] 0.4269015
+[138,] 0.4269044
+[139,] 0.4269075
+[140,] 0.4269069
+[141,] 0.4269083
+[142,] 0.4269098
+[143,] 0.4269094
+[144,] 0.4269101
+[145,] 0.4269109
+[146,] 0.4269115
+[147,] 0.4269125
+[148,] 0.4269144
+[149,] 0.4269166
+[150,] 0.4269180
+[151,] 0.4269197
+[152,] 0.4269209
+[153,] 0.4269221
+[154,] 0.4269224
+[155,] 0.4269229
+[156,] 0.4269243
+[157,] 0.4269254
+[158,] 0.4269269
+[159,] 0.4269279
+[160,] 0.4269291
+[161,] 0.4269307
+[162,] 0.4269309
+[163,] 0.4269315
+[164,] 0.4269328
+[165,] 0.4269338
+[166,] 0.4269351
+[167,] 0.4269346
+[168,] 0.4269356
+[169,] 0.4269364
+[170,] 0.4269375
+[171,] 0.4269389
+[172,] 0.4269389
+[173,] 0.4269406
+[174,] 0.4269412
+[175,] 0.4269422
+[176,] 0.4269436
+[177,] 0.4269438
+[178,] 0.4269441
+[179,] 0.4269444
+[180,] 0.4269459
+[181,] 0.4269472
+[182,] 0.4269477
+[183,] 0.4269484
+[184,] 0.4269490
+[185,] 0.4269501
+[186,] 0.4269510
+[187,] 0.4269519
+[188,] 0.4269525
+[189,] 0.4269523
+[190,] 0.4269530
+[191,] 0.4269536
+[192,] 0.4269552
+[193,] 0.4269552
+[194,] 0.4269557
+[195,] 0.4269562
+[196,] 0.4269565
+[197,] 0.4269571
+[198,] 0.4269578
+[199,] 0.4269584
+[200,] 0.4269591
+[201,] 0.4269597
+[202,] 0.4269603
+[203,] 0.4269607
+[204,] 0.4269614
+[205,] 0.4269617
+[206,] 0.4269619
+[207,] 0.4269629
+[208,] 0.4269634
+[209,] 0.4269637
+[210,] 0.4269643
+[211,] 0.4269644
+[212,] 0.4269650
+[213,] 0.4269657
+[214,] 0.4269659
+[215,] 0.4269665
+[216,] 0.4269672
+[217,] 0.4269679
+[218,] 0.4269681
+[219,] 0.4269686
+[220,] 0.4269685
+[221,] 0.4269694
+[222,] 0.4269698
+[223,] 0.4269702
+[224,] 0.4269705
+[225,] 0.4269710
+[226,] 0.4269715
+[227,] 0.4269719
+[228,] 0.4269727
+[229,] 0.4269729
+[230,] 0.4269733
+[231,] 0.4269737
+[232,] 0.4269742
+[233,] 0.4269750
+[234,] 0.4269754
+[235,] 0.4269758
+[236,] 0.4269762
+[237,] 0.4269765
+[238,] 0.4269768
+[239,] 0.4269769
+[240,] 0.4269771
+[241,] 0.4269775
+[242,] 0.4269783
+[243,] 0.4269787
+[244,] 0.4269787
+[245,] 0.4269793
+[246,] 0.4269795
+[247,] 0.4269800
+[248,] 0.4269803
+[249,] 0.4269804
+[250,] 0.4269809
+[251,] 0.4269812
+[252,] 0.4269814
+[253,] 0.4269817
+[254,] 0.4269817
+[255,] 0.4269821
+[256,] 0.4269826
+[257,] 0.4269828
